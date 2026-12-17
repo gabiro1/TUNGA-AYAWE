@@ -62,15 +62,12 @@ function Home({ onBook }) {
             <h1>Make room for what <span>matters.</span></h1>
             <p className="hero-lede">Financial solutions built around real life. Whether you are managing a personal need, supporting your family or growing your business, we are here to help you move forward.</p>
             <div className="hero-actions"><a className="button button-yellow" href="#services">Explore our services <ArrowIcon /></a><button className="text-button text-button-light" onClick={onBook}>Book a service <ArrowIcon /></button></div>
-            <div className="hero-note"><span className="note-line" />A simpler first conversation, with no pressure to decide today.</div>
           </div>
           <div className="hero-visual">
             <div className="hero-image-wrap"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=90" alt="A family sharing a relaxed moment together" /></div>
             <div className="hero-sticker"><span>Finance<br />for real<br /><strong>life.</strong></span><i>↗</i></div>
-            <div className="hero-caption"><span>01</span><span>People first, always.</span></div>
           </div>
         </div>
-        <div className="hero-bottom shell"><span>Helping you take the next step</span><span className="hero-scroll">Scroll to explore <i>↓</i></span></div>
       </section>
 
       <section className="intro section-cream" id="about">
