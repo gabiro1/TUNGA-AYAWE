@@ -37,7 +37,7 @@ function Header({ onBook }) {
 
   return <header className="site-header">
     <div className="shell header-inner">
-      <Wordmark />
+      <Wordmark light />
       <nav className={open ? 'desktop-nav nav-open' : 'desktop-nav'} aria-label="Primary navigation">
         {navItems.map(([label, href]) => <a href={href} key={href}>{label}</a>)}
         <Link className="header-staff-link" to="/admin">Staff portal</Link>
