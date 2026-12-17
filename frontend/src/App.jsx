@@ -65,7 +65,6 @@ function Home({ onBook }) {
           </div>
           <div className="hero-visual">
             <div className="hero-image-wrap"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=90" alt="A family sharing a relaxed moment together" /></div>
-            <div className="hero-sticker"><span>Finance<br />for real<br /><strong>life.</strong></span><i>↗</i></div>
           </div>
         </div>
       </section>
