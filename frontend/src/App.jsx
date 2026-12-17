@@ -27,7 +27,7 @@ function ArrowIcon({ diagonal = false }) {
 }
 
 function Wordmark({ light = false }) {
-  return <Link className={`wordmark ${light ? 'wordmark-light' : ''}`} to="/" aria-label="Tunga Ayawe home"><span className="wordmark-mark">TA</span><span><strong>TUNGA</strong><em>AYAWE</em></span></Link>;
+  return <Link className={`wordmark ${light ? 'wordmark-light' : ''}`} to="/" aria-label="Tunga Ayawe home"><span><strong>TUNGA</strong><em>AYAWE</em></span></Link>;
 }
 
 function Header({ onBook }) {
@@ -129,3 +129,4 @@ function AdminPage() { const [filter, setFilter] = useState('All'); return <><di
 function Metric({ label, value, note }) { return <div className="metric-card"><span>{label}</span><strong>{value}</strong><small>{note}</small></div>; }
 
 export default function App() { const [booking, setBooking] = useState(null); const openBooking = (service = null) => setBooking(service || {}); return <div className="app"><Routes><Route path="/services/:id" element={<ServiceDetail onBook={openBooking} />} /><Route path="/track" element={<TrackPage />} /><Route path="/admin" element={<AdminPage />} /><Route path="*" element={<><Header onBook={openBooking} /><Home onBook={openBooking} /></>} /></Routes>{booking && <BookingModal service={booking} onClose={() => setBooking(null)} />}</div>; }
+
